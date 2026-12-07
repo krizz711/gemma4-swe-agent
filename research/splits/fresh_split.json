@@ -1,0 +1,69 @@
+{
+ "eval": {
+  "tasks": 81,
+  "repos": 16,
+  "baseline": {
+   "2/2": 37,
+   "1/2": 44
+  },
+  "statements": {
+   "commit+changelog": 9,
+   "pr": 52,
+   "commit": 6,
+   "issue": 14
+  }
+ },
+ "train": {
+  "tasks": 62,
+  "repos": 14,
+  "baseline": {
+   "2/2": 35,
+   "1/2": 27
+  },
+  "statements": {
+   "pr": 43,
+   "commit+changelog": 2,
+   "issue": 15,
+   "commit": 2
+  }
+ },
+ "repos": {
+  "eval": [
+   "Delgan/loguru",
+   "PyCQA/isort",
+   "executablebooks/markdown-it-py",
+   "fastapi/sqlmodel",
+   "hynek/structlog",
+   "marshmallow-code/marshmallow",
+   "more-itertools/more-itertools",
+   "pallets/click",
+   "psf/black",
+   "pydantic/pydantic-settings",
+   "python-attrs/cattrs",
+   "python-jsonschema/jsonschema",
+   "scrapy/parsel",
+   "simonw/sqlite-utils",
+   "strawberry-graphql/strawberry",
+   "tox-dev/platformdirs"
+  ],
+  "train": [
+   "Kludex/python-multipart",
+   "Python-Markdown/markdown",
+   "Textualize/textual",
+   "encode/uvicorn",
+   "fastapi/typer",
+   "jd/tenacity",
+   "litestar-org/litestar",
+   "pallets/flask",
+   "pallets/werkzeug",
+   "pypa/packaging",
+   "pytest-dev/pluggy",
+   "python-attrs/attrs",
+   "python-humanize/humanize",
+   "python-poetry/poetry-core",
+   "scrapy/w3lib",
+   "tqdm/tqdm",
+   "urllib3/urllib3"
+  ]
+ }
+}

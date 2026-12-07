@@ -1,0 +1,91 @@
+# Private backup of our own work. Never commit data we do not own or may not redistribute.
+
+# competition data must not be published (rules 2.4b); copies of the harness packages and its README
+data/
+harness/
+research/HARNESS_README.md
+research/competition_pages.md
+research/leaderboard_latest.json
+research/leaderboard_*.json
+research/lb_*/
+# stage-B outputs (teacher-derived conversations and thoughts) and the harness-derived system message
+research/teacher/out_*/
+research/teacher/v11_system.txt
+
+# Google's model files (fetch from Kaggle: google/gemma-4)
+research/model_files/
+
+# other people's notebooks and forum posts
+research/notebooks/
+research/notebooks_all/
+research/notebooks_clean/
+research/nb_raw/
+research/nb_raw_*/
+research/nb_clean_*/
+research/notebook_list_*.json
+research/writeups_*/
+research/notebook_index.json
+research/notebook_groups.json
+research/forum_dump*.md
+
+# raw run recordings and logs (they quote competition repo code; Kaggle keeps them as kernel outputs)
+**/calls.jsonl.gz
+research/**/results/
+research/**/*.log
+research/**/*.log.err
+research/*.log
+research/*.log.err
+research/**/*.zip
+research/**/*.tgz
+
+# regenerable or scratch
+research/nb_out/
+research/scratch/
+research/sft/
+tools/rules_dump.txt
+**/__pycache__/
+*.pyc
+
+# other people's public bundles (Apache 2.0, re-extract with the scratch extractor; attributed in LEDGER.md)
+submissions/pub-*/
+research/*.err
+research/tpu_run*_log.txt
+
+# per-task traces quote competition repo code
+research/**/results_*
+research/**/trace_*.json
+research/staff_replies*.md
+research/synth_pr/
+research/synth_rebench/
+research/replay/
+
+# model weights never go to git (submission bundles with adapters)
+*.safetensors
+submissions/zips/*lora*.zip
+submissions/zips/lora_upload/
+
+# teacher (nebius SWE-rebench OpenHands) data: converted trajectories stay out of git; aggregate stats only
+research/teacher/*.jsonl
+research/teacher/*.jsonl.gz
+research/teacher/repos/
+research/g0/
+research/teacher/v8_tools.json
+
+# generated figures (rebuild with tools/viz_eval.py / tools/viz_train.py)
+research/figs/
+
+# TPU run outputs (adapters are ~0.5 GB)
+research/tpu_*/
+
+# RFT selections and rendered training rows (conversations: never committed)
+research/rft/
+
+# downloaded eval outputs and assembled SFT bundles (data: never committed; archived in C:/dev/g4-rollouts)
+research/g4-*/
+research/teacher/sft_*
+
+# DPO preference pairs (conversations: never committed)
+research/dpo/
+submissions/cf-t1/
+research/loop/
+submissions/cf-check*/

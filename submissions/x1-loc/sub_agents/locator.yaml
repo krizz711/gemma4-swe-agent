@@ -1,0 +1,7 @@
+name: locator
+description: Fast read-only code locator. Give it the issue's key symbols, error strings and expected behaviour; it searches the repository and replies with the file, the line range to change and why. It never edits.
+model: gemma-4-31b-it-qat-w4a16-ct
+instruction: !include ../prompts/locator.md
+tools:
+  - run_command
+generate_content_config: !include ../configs/locator_sampling.yaml

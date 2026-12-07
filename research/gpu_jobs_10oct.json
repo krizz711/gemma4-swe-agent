@@ -1,0 +1,36 @@
+[
+ [
+  "--arms",
+  "v2=submissions/v2-verify2,v4=submissions/v4-lines,v5=submissions/v5-tmp",
+  "--mode",
+  "real",
+  "--par",
+  "3",
+  "--fast-kv",
+  "--tasks",
+  "research/splits/select.txt",
+  "--slug",
+  "g4-l2-arms-v2v4v5",
+  "--wall-hours",
+  "6",
+  "--timeout-hours",
+  "7"
+ ],
+ [
+  "submissions/v5-tmp",
+  "--mode",
+  "rollout",
+  "--synth-sources",
+  "munalsingh/g4-synth-b,munalsingh/g4-synth-c,munalsingh/g4-synth-d",
+  "--tasks",
+  "research/splits/synth_verified.txt",
+  "--par",
+  "4",
+  "--slug",
+  "g4-rollout-v5-r1",
+  "--wall-hours",
+  "10.5",
+  "--timeout-hours",
+  "11.8"
+ ]
+]
